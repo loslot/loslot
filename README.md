@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Clickable Portfolio Card -->
-  <a href="https://lot-los-portfolio.vercel.app/#about" target="_blank">
+  <a href="https://portfolio.lotlos.me/#home" target="_blank">
     <img
       src="terminal-dark.svg?v=2"
       alt="Lot Los - Full-Stack Developer and AI Engineer"
